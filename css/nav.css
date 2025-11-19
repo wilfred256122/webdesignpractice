@@ -1,0 +1,28 @@
+
+
+
+.navbar{
+    margin:0%;
+    padding: 0%;
+    height: 20vh;
+}
+
+
+.navbar ul{
+    background-color: black;
+    padding: 25px;
+    margin: 0px;
+    overflow: hidden;
+    
+    
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+     
+}
+
+.navbar li{
+    float: left;   
+}

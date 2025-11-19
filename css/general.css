@@ -1,0 +1,57 @@
+*{
+    padding: unset;
+    margin: unset;
+    box-sizing: border-box;
+}
+
+
+
+header{
+    background-color: rgba(40,167, 185, 1);
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    justify-content:space-between;
+    box-shadow: 0 4px 8px 0 rgba(142, 28, 28, 0.2)
+    
+}
+.title Search_bar center-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font: size 2px;;
+    color: rgb(248, 239, 239);
+    border-radius: 80px;
+}
+    
+.li{
+    list-style: none;
+    display: inline;
+    margin: 20px;
+}
+
+.search-bar{
+    font-family: 'Arial Narrow Bold', sans-serif;
+    font-size: 200px;
+    color: white;
+}
+a{
+    color: rgb(36, 6, 6);
+    text-decoration: none;
+    font-size: 25px;
+    margin: 13px;
+    padding: 1px; 
+}
+
+.user_options center-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    color: white;
+}
